@@ -29,7 +29,7 @@
   "dependencies": {
     "@iomancer/mail-agent-daemon": "workspace:*",
     "@iomancer/mail-agent-shared": "workspace:*",
-    "commander": "14.0.3"
+    "commander": "15.0.0"
   },
   "devDependencies": {
     "@types/node": "25.5.0",
